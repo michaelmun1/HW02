@@ -147,7 +147,7 @@ except RuntimeError as e:
 # and can be solved using the Newton method I think
 
 
-# E - e*sin(E) - M = 0
+# Kepplers Equation: E - e*sin(E) - M = 0
 
 
 print("\n\nQ3 - Kepler's equation:  E - e*sin(E) - M = 0")
@@ -188,7 +188,7 @@ def newton_kepler(M, e, eps, max_iter=100):
     return E, steps, False  # fail
 
 
-# tolerance
+# tolerance choice for q3
 epsilon_q3 = 1e-6
 
 # Vary parameters
