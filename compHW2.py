@@ -18,7 +18,7 @@ def df(x):
     return 3*x**2 - 14*x + 14
 
 
-# Bisectoin Method
+# Bisection Method
 
 def bisection(a, b, eps):
     if f(a) * f(b) > 0:
@@ -49,7 +49,7 @@ def bisection(a, b, eps):
             a = m
 
 
-# Newton Method
+# Newton-Raphson Method
 
 def newton(x0, eps, max_iter=100):
     x = x0
@@ -78,11 +78,11 @@ def newton(x0, eps, max_iter=100):
     raise RuntimeError("Newton method did not converge.")
 
 
-#  error tolerance (given in problem)
+#  Q2a error tolerance (given in problem)
 
 epsilon = 1e-6
 
-#  initial guesses
+# my initial guesses
 root_bis, steps_bis = bisection(0.0, 1.0, epsilon)
 
 print(f"\nBisection root: {root_bis:.8f}")
@@ -147,18 +147,18 @@ except RuntimeError as e:
 # and can be solved using the Newton method I think
 
 
-# Kepplers Equation: E - e*sin(E) - M = 0
+# Keplers Equation: E - e*sin(E) - M = 0
 
 
 print("\n\nQ3 - Kepler's equation:  E - e*sin(E) - M = 0")
 
 
-#define kepler equation
+# define Kepler's equation
 def kepler(E, e, M):
     return E - e*np.sin(E) - M
 
 
-#define kepler equation derivative
+# define Keplers equation derivative
 def dkepler(E, e):
     return 1 - e*np.cos(E)
 
@@ -190,6 +190,7 @@ def newton_kepler(M, e, eps, max_iter=100):
 
 # tolerance choice for q3
 epsilon_q3 = 1e-6
+
 
 # Vary parameters
 e_values = [0.0, 0.3, 0.6, 0.9]
